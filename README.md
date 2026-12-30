@@ -1,3 +1,10 @@
+# Fork goals
+
+- fetch water usage data from AnyQuest Cyble Basic V1.1 meters
+- ultimately using ESP32-S3 on [Waveshare ESP32-S3-Touch-LCD-3.5](https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.5)
+  - temporarily using ESP32 on [ESP32-PICO-KIT v4.1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-pico-kit/user_guide.html)
+- as an ESP-IDF component
+
 # EverBlu Cyble meter reader for Home Assistant
 
 [![ESP8266 build](https://github.com/genestealer/everblu-meters-esp8266-improved/actions/workflows/build-esp8266.yml/badge.svg?branch=main)](https://github.com/genestealer/everblu-meters-esp8266-improved/actions/workflows/build-esp8266.yml)
