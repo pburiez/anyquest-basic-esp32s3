@@ -41,3 +41,9 @@
 #define CUSTOM_SPI_SS	25
 #define LED_BUILTIN	2	/* on breadboard */
 
+/* Tests for AnyQuest Cyble Basic V1.1 meters */
+#undef  WAKEUP_DURATION_MS
+#define WAKEUP_DURATION_MS	3000
+//#undef  TX_STOP_BITS
+//#define TX_STOP_BITS		2
+
