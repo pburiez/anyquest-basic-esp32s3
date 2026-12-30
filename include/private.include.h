@@ -33,3 +33,11 @@
 #undef  DEBUG_CC1101
 #define DEBUG_CC1101		1
 
+/* Adjust for ESP32-PICO-KIT v4.1 */
+#undef  GDO0
+#define GDO0		4
+#undef  GDO2
+#define GDO2		27
+#define CUSTOM_SPI_SS	25
+#define LED_BUILTIN	2	/* on breadboard */
+

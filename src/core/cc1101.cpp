@@ -401,6 +401,11 @@ bool cc1101_set_tx_stop_bits(uint8_t stop_bits)
 #define SPI_SS SS
 #endif
 
+#ifdef CUSTOM_SPI_SS
+#undef  SPI_SS
+#define SPI_SS	CUSTOM_SPI_SS
+#endif
+
 int _spi_speed = 0;
 int wiringPiSPIDataRW(int channel, unsigned char *data, int len)
 {
